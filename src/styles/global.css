@@ -1,20 +1,22 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 
 :root {
   --font-sans: 'DM Sans', system-ui, sans-serif;
-  --font-display: 'Newsreader', Georgia, serif;
+  --font-display: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
   --font-mono: 'DM Mono', ui-monospace, monospace;
 
-  --color-bg: #fbfaf7;
-  --color-surface: #f5f2ed;
-  --color-border: #ded8d0;
-  --color-text: #241f27;
-  --color-text-muted: #554d57;
-  --color-accent: #5B2E99;
-  --color-accent-hover: #482476;
+  --color-bg: #f6f7f9;
+  --color-surface: #edf0f5;
+  --color-border: #d3dae6;
+  --color-text: #192131;
+  --color-text-muted: #49556a;
+  --color-accent: #514390;
+  --color-accent-hover: #3e326f;
   --color-accent-contrast: #ffffff;
+  --color-accent-wash: #e9e7f6;
+  --color-accent-border: #a99ccf;
   --color-focus: var(--color-accent);
-  --color-selection: #e9ddf7;
+  --color-selection: #ded9f5;
 
   --container-width: 77.5rem;
   --container-padding: clamp(1.25rem, 4vw, 2.5rem);
@@ -234,8 +236,8 @@ main:focus {
 .card__title {
   margin-bottom: 0;
   font-family: var(--font-display);
-  font-weight: 500;
-  font-size: 1.85rem;
+  font-weight: 600;
+  font-size: 1.45rem;
 }
 
 .card__text {
@@ -275,14 +277,14 @@ main:focus {
 
 .brand-mark {
   display: inline-grid;
-  grid-auto-flow: column;
   place-content: center;
   width: 2.2rem;
   height: 2.2rem;
   border-radius: var(--radius-sm);
-  background: #ede4f5;
-  color: var(--color-accent);
-  font: 500 1.3rem / 1 var(--font-display);
+  background: var(--color-text);
+  color: #fff;
+  font: 600 1.125rem / 1 var(--font-display);
+  letter-spacing: -0.05em;
 }
 
 .site-nav {
@@ -325,8 +327,8 @@ main:focus {
 }
 
 .header-contact:hover {
-  background: #f0e9f7;
-  border-color: #b79acb;
+  background: var(--color-accent-wash);
+  border-color: var(--color-accent-border);
 }
 
 .text-link:hover {
@@ -385,10 +387,10 @@ main:focus {
 .hero__title {
   margin-bottom: 0.55rem;
   font-family: var(--font-display);
-  font-size: clamp(3.5rem, 7.7vw, 7.1rem);
-  font-weight: 400;
-  line-height: 0.99;
-  letter-spacing: -0.058em;
+  font-size: clamp(2.75rem, 7.15vw, 6.35rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.067em;
 }
 
 .hero__title span {
@@ -424,7 +426,7 @@ main:focus {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid #ded0e9;
+  border: 1px solid #283448;
   border-radius: var(--radius-sm);
 }
 
@@ -456,10 +458,10 @@ main:focus {
 .section__title {
   margin-bottom: var(--space-3);
   font-family: var(--font-display);
-  font-size: clamp(2.65rem, 5.1vw, 4.4rem);
-  font-weight: 400;
-  letter-spacing: -0.055em;
-  line-height: 1;
+  font-size: clamp(2.2rem, 4.7vw, 4rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 1.05;
 }
 
 .section__intro {
@@ -523,7 +525,7 @@ main:focus {
   overflow: hidden;
   aspect-ratio: 550 / 310;
   border-radius: var(--radius-sm);
-  background: #ede6f4;
+  background: var(--color-surface);
 }
 
 .project-card__visual :is(svg, img) {
@@ -550,7 +552,7 @@ main:focus {
 }
 
 .project-card .card__title {
-  font-size: clamp(1.85rem, 3vw, 2.35rem);
+  font-size: clamp(1.55rem, 2.7vw, 2.1rem);
 }
 
 .project-card__footer {
@@ -569,7 +571,7 @@ main:focus {
 }
 
 #contact {
-  background: #f0e9f5;
+  background: var(--color-surface);
 }
 
 .contact-panel {
@@ -579,7 +581,7 @@ main:focus {
   justify-content: space-between;
   gap: var(--space-5);
   padding-top: var(--space-5);
-  border-top: 1px solid #d7c8e1;
+  border-top: 1px solid var(--color-border);
 }
 
 .contact-panel__email {

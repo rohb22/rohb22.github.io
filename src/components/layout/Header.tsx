@@ -10,7 +10,7 @@ export function Header() {
           href="#hero"
           aria-label={`${profile.name}, back to top`}
         >
-          <span className="brand-mark" aria-hidden="true">rp<span>.</span></span>
+          <span className="brand-mark" aria-hidden="true">rb</span>
           <span>{profile.name}</span>
         </a>
         <nav aria-label="Primary">

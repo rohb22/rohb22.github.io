@@ -18,24 +18,22 @@ export function TerrainStudy() {
   return (
     <svg className="terrain" viewBox="0 0 480 350" fill="none" aria-hidden="true">
       <defs>
-        <pattern id="terrain-paper" width="14" height="14" patternUnits="userSpaceOnUse">
-          <circle cx="1" cy="1" r=".65" fill="#a886c8" opacity=".38" />
+        <pattern id="terrain-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+          <path d="M0 16V0h16" stroke="#43506a" strokeWidth=".7" opacity=".55" />
         </pattern>
       </defs>
-      <rect width="480" height="350" fill="#ede6f4" />
-      <rect x="15" y="15" width="450" height="320" fill="url(#terrain-paper)" />
-      <path d="M24 34V24h10m412 0h10v10M24 316v10h10m412 0h10v-10" stroke="#8c6ba8" />
-      <circle cx="240" cy="172" r="115" stroke="#a98abf" strokeDasharray="2 5" opacity=".75" />
-      <circle cx="240" cy="172" r="143" stroke="#b59ac9" strokeDasharray="2 6" opacity=".65" />
-      <path d="M240 42v270M45 172h390" stroke="#af96c4" strokeDasharray="3 6" opacity=".65" />
-      <path d="M52 196 234 111l197 84-181 89z" fill="#e5d8ef" fillOpacity=".68" stroke="#a98abf" />
-      <g stroke="#714593" strokeWidth=".85" strokeLinejoin="round">
+      <rect width="480" height="350" fill="#202a3d" />
+      <rect x="16" y="16" width="448" height="318" fill="url(#terrain-grid)" />
+      <path d="M24 34V24h10m412 0h10v10M24 316v10h10m412 0h10v-10" stroke="#8c9bb6" />
+      <path d="M240 42v270M45 172h390" stroke="#8493b0" strokeDasharray="3 6" opacity=".7" />
+      <path d="M52 196 234 111l197 84-181 89z" fill="#343c59" fillOpacity=".85" stroke="#7b82ae" />
+      <g stroke="#c0b6e9" strokeWidth=".95" strokeLinejoin="round">
         {terrainLines.map(([u, v]) => (
           <g key={u}><polyline points={u} /><polyline points={v} opacity=".75" /></g>
         ))}
       </g>
-      <path d="M53 48v12m-6-6h12m367 238v12m-6-6h12" stroke="#785195" />
-      <circle cx="240" cy="54" r="3" fill="#6b4290" />
+      <path d="M53 48v12m-6-6h12m367 238v12m-6-6h12M240 47v14m-7-7h14" stroke="#aeb8ce" />
+      <circle cx="240" cy="54" r="2" fill="#d9d0f5" />
     </svg>
   );
 }
@@ -43,7 +41,7 @@ export function TerrainStudy() {
 const artwork = {
   'project-manager': {
     label: 'Concept illustration of the Project Manager mobile app',
-    paper: '#e7ddf1',
+    paper: '#e5e2f2',
     scene: (
       <>
         <rect x="214" y="39" width="153" height="252" rx="18" fill="#a689bf" opacity=".45" />
@@ -66,7 +64,7 @@ const artwork = {
   },
   'thermal-expansion-simulator': {
     label: 'Concept illustration of an interactive thermal expansion simulation',
-    paper: '#e8ebe4',
+    paper: '#e2ebe9',
     scene: (
       <>
         <rect x="63" y="42" width="434" height="236" rx="11" fill="#98a496" opacity=".45" />
@@ -91,18 +89,18 @@ const artwork = {
   },
   'ayanon-timer': {
     label: 'Concept illustration of Ayanon Timer showing a study session',
-    paper: '#f0e3da',
+    paper: '#e1e8f3',
     scene: (
       <>
-        <rect x="106" y="42" width="355" height="237" rx="10" fill="#c2a290" opacity=".5" />
-        <rect x="99" y="33" width="355" height="237" rx="10" fill="#fffbf6" stroke="#977760" />
-        <text x="124" y="60" fontSize="12" fontWeight="700" fill="#684738">Ayanon</text>
-        <path d="M99 74h355" stroke="#e3d4c8" />
-        <circle cx="276" cy="154" r="61" fill="#f6e9df" stroke="#dec3b0" strokeWidth="4" />
-        <path d="M276 93a61 61 0 0 1 54 90" stroke="#8f5e48" strokeWidth="4" strokeLinecap="round" fill="none" />
-        <text x="276" y="143" textAnchor="middle" fontSize="9" fill="#694d3e">FOCUS SESSION</text>
-        <text x="276" y="170" textAnchor="middle" fontSize="28" fill="#402b21">25:00</text>
-        <rect x="233" y="229" width="86" height="23" rx="5" fill="#784d3c" />
+        <rect x="106" y="42" width="355" height="237" rx="10" fill="#9baec9" opacity=".5" />
+        <rect x="99" y="33" width="355" height="237" rx="10" fill="#f8faff" stroke="#7187a7" />
+        <text x="124" y="60" fontSize="12" fontWeight="700" fill="#324768">Ayanon</text>
+        <path d="M99 74h355" stroke="#cbd6e8" />
+        <circle cx="276" cy="154" r="61" fill="#edf2fa" stroke="#c8d5ea" strokeWidth="4" />
+        <path d="M276 93a61 61 0 0 1 54 90" stroke="#546f9a" strokeWidth="4" strokeLinecap="round" fill="none" />
+        <text x="276" y="143" textAnchor="middle" fontSize="9" fill="#41577a">FOCUS SESSION</text>
+        <text x="276" y="170" textAnchor="middle" fontSize="28" fill="#233451">25:00</text>
+        <rect x="233" y="229" width="86" height="23" rx="5" fill="#3f5880" />
         <text x="276" y="244" textAnchor="middle" fontSize="9" fill="#fff">Start session</text>
       </>
     ),
