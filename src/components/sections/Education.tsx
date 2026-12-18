@@ -10,7 +10,7 @@ export function Education() {
           <h3 className="card__title">{profile.education.program}</h3>
           <p className="card__text">{profile.location}</p>
         </div>
-        <p className="card__text">{profile.education.description}</p>
+        {profile.education.description && <p className="card__text">{profile.education.description}</p>}
       </article>
     </Section>
   );

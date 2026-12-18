@@ -16,7 +16,7 @@ export interface Profile {
   email: string;
   summary: string;
   about: string[];
-  education: { program: string; description: string };
+  education: { program: string; description?: string };
   socials: SocialLink[];
 }
 

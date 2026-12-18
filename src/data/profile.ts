@@ -10,11 +10,10 @@ export const profile: Profile = {
     'I’m a Computer Engineering student from the Philippines. I’m interested in software development and AI.',
   about: [
     'I built most of the projects here while I was learning to program and trying out different tools. Project Manager, Ayanon Timer, and Bookmark were personal projects I worked on outside class.',
-    'I’m currently learning machine learning and starting to explore AI engineering.',
+    'I’m currently learning machine learning and starting to explore AI engineering. As I build projects in those areas, I’ll swap out some of the earlier ones here.',
   ],
   education: {
     program: 'Computer Engineering',
-    description: 'C++ was part of my first-year coursework. I used it with Godot for the thermal expansion simulator, a group assignment for class.',
   },
   socials: [
     { label: 'GitHub', href: 'https://github.com/rohb22' },
