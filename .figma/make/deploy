@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+npm run build -- --configLoader runner
+[[ -f dist/index.html ]] || {
+  echo "Expected static build output at dist/index.html" >&2
+  exit 1
+}
+exec figma make deploy --build-dir dist
