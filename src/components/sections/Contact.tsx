@@ -6,7 +6,7 @@ export function Contact() {
   return (
     <Section
       id="contact"
-      label="05 / Contact"
+      label="Contact"
       title="Let’s talk."
       intro="I’m interested in software engineering opportunities and in meeting people who like building useful things."
     >

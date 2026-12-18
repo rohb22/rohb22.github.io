@@ -6,7 +6,7 @@ export function Skills() {
   return (
     <Section
       id="skills"
-      label="03 / Skills"
+      label="Skills"
       title="My toolkit"
     >
       <div className="card-grid">

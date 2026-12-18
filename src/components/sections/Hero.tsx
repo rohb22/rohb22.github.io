@@ -1,13 +1,11 @@
 import { profile } from '../../data/profile';
 import { ButtonLink } from '../ui/ButtonLink';
-import { GeometricArtwork } from '../ui/PortfolioArt';
 
 export function Hero() {
   return (
     <section id="hero" className="hero" aria-labelledby="hero-title">
-      <div className="container hero__inner">
-        <div>
-          <p className="eyebrow hero__eyebrow">Computer Engineering Student</p>
+      <div className="container">
+        <div className="hero__copy">
           <h1 id="hero-title" className="hero__title">
             {profile.name}<span aria-hidden="true">.</span>
           </h1>
@@ -17,9 +15,6 @@ export function Hero() {
             <ButtonLink href="#projects">View selected work <span aria-hidden="true">↓</span></ButtonLink>
             <a className="text-link hero__contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
           </div>
-        </div>
-        <div className="hero__figure">
-          <GeometricArtwork />
         </div>
       </div>
     </section>

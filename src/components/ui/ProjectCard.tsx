@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import type { Project } from '../../types';
-import { ProjectArtwork } from './PortfolioArt';
 import { Tag } from './Tag';
 
 interface ProjectCardProps {
@@ -12,13 +11,15 @@ export function ProjectCard({ project }: ProjectCardProps) {
   const image = project.image;
   return (
     <article className="card project-card">
-      <div className="project-card__visual">
-        {image && failedImage !== image.src ? (
-          <img src={image.src} alt={image.alt} loading="lazy" onError={() => setFailedImage(image.src)} />
-        ) : (
-          <ProjectArtwork projectId={project.id} />
-        )}
-      </div>
+      {image && (
+        <div className="project-card__visual">
+          {failedImage === image.src ? (
+            <p className="project-placeholder">Screenshot unavailable</p>
+          ) : (
+            <img src={image.src} alt={image.alt} loading="lazy" onError={() => setFailedImage(image.src)} />
+          )}
+        </div>
+      )}
       <div className="project-card__content">
         <p className="eyebrow">{project.category}</p>
         <h3 className="card__title">{project.title}</h3>

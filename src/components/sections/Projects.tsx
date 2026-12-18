@@ -7,7 +7,7 @@ export function Projects() {
     <Section
       id="projects"
       title="Selected work"
-      label="01 / Projects"
+      label="Projects"
     >
       <div className="card-grid">
         {projects.map((project) => (
