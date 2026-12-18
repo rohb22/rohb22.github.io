@@ -430,16 +430,6 @@ main:focus {
   border-radius: var(--radius-sm);
 }
 
-.figure-caption {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.25rem 0.75rem;
-  margin-top: 0.7rem;
-  color: var(--color-text-muted);
-  font: 400 0.875rem / 1.45 var(--font-mono);
-}
-
 .section {
   padding-block: clamp(3rem, 5.7vw, 5.25rem);
   border-top: 1px solid var(--color-border);

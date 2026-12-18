@@ -11,7 +11,6 @@ export function Header() {
           aria-label={`${profile.name}, back to top`}
         >
           <span className="brand-mark" aria-hidden="true">rb</span>
-          <span>{profile.name}</span>
         </a>
         <nav aria-label="Primary">
           <ul className="site-nav">

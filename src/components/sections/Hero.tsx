@@ -1,6 +1,6 @@
 import { profile } from '../../data/profile';
 import { ButtonLink } from '../ui/ButtonLink';
-import { FeaturedProjectArtwork } from '../ui/PortfolioArt';
+import { GeometricArtwork } from '../ui/PortfolioArt';
 
 export function Hero() {
   return (
@@ -18,13 +18,9 @@ export function Hero() {
             <a className="text-link hero__contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <figure className="hero__figure">
-          <FeaturedProjectArtwork />
-          <figcaption className="figure-caption">
-            <span>Fig. 01 <span aria-hidden="true">/</span> Project Manager concept</span>
-            <span>{profile.location}</span>
-          </figcaption>
-        </figure>
+        <div className="hero__figure">
+          <GeometricArtwork />
+        </div>
       </div>
     </section>
   );

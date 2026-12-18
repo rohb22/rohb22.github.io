@@ -1,15 +1,12 @@
-export function FeaturedProjectArtwork() {
+export function GeometricArtwork() {
   return (
-    <svg className="hero__artwork" viewBox="0 0 480 350" fill="none" role="img" aria-label="Concept mockup of Project Manager, a mobile app for capturing and organizing project ideas" fontFamily="system-ui, sans-serif">
+    <svg className="hero__artwork" viewBox="0 0 480 350" fill="none" aria-hidden="true">
       <rect width="480" height="350" fill="#202a3d" />
-      <path d="M24 34V24h10m412 0h10v10M24 316v10h10m412 0h10v-10" stroke="#8998b4" />
-      <rect x="43" y="62" width="175" height="235" rx="20" fill="#303b54" stroke="#50607c" />
-      <g transform="translate(-147 5) scale(1.07)">{artwork['project-manager'].scene}</g>
-      <path d="M267 112h24" stroke="#b9abe5" />
-      <text x="267" y="103" fill="#c2b6e9" fontSize="14" fontFamily="monospace">MOBILE APP</text>
-      <text x="267" y="151" fill="#f6f7fc" fontSize="30" fontWeight="600" letterSpacing="-1">Project</text>
-      <text x="267" y="186" fill="#f6f7fc" fontSize="30" fontWeight="600" letterSpacing="-1">Manager</text>
-      <text x="267" y="221" fill="#c0cbe0" fontSize="15">React Native / Expo</text>
+      <path d="M128 255v-80a80 80 0 0 1 80-80h32v40h-32a40 40 0 0 0-40 40v80Z" fill="#c2b6e9" />
+      <path d="M184 255v-80a24 24 0 0 1 24-24h32v104Z" fill="#485b7b" />
+      <path d="M256 95h96v96h-96Z" stroke="#889bb8" />
+      <path d="M256 95h96v96Z" fill="#7185a5" />
+      <path d="M256 207h96v48h-96Z" fill="#dbe2f0" />
     </svg>
   );
 }
