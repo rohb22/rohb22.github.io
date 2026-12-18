@@ -6,11 +6,11 @@ export const projects: Project[] = [
     title: 'Project Manager',
     category: 'Mobile app',
     description:
-      'A mobile app to quickly capture and organize project ideas, so no good concept gets forgotten.',
+      'A React Native app built with Expo for writing down and organizing project ideas.',
     technologies: ['React Native', 'Expo'],
     links: [
       {
-        label: 'View source',
+        label: 'Source code',
         href: 'https://github.com/rohb22/Project-Manager',
       },
     ],
@@ -18,13 +18,13 @@ export const projects: Project[] = [
   {
     id: 'thermal-expansion-simulator',
     title: 'Thermal Expansion Simulator',
-    category: 'Interactive simulation',
+    category: 'Academic group project',
     description:
-      'A physics-based simulation built with Godot that visually demonstrates thermal expansion as an interactive, accessible educational tool.',
-    technologies: ['Godot'],
+      'My group built this simulator in Godot and C++ for a class requirement. You can enter values like the starting length and temperature to see how a material expands or contracts.',
+    technologies: ['Godot', 'C++'],
     links: [
       {
-        label: 'View source',
+        label: 'Source code',
         href: 'https://github.com/rohb22/thermal-expansion-simulator',
       },
     ],
@@ -34,11 +34,11 @@ export const projects: Project[] = [
     title: 'Ayanon Timer',
     category: 'Web app',
     description:
-      'A minimalist productivity tool that helps students manage study sessions with a clean countdown interface, session tracking, and optional break reminders.',
+      'A study timer built with React. It alternates between study sessions and breaks, with adjustable durations and optional background music.',
     technologies: ['React'],
     links: [
       {
-        label: 'View source',
+        label: 'Source code',
         href: 'https://github.com/rohb22/ayanontimer',
       },
     ],
@@ -46,12 +46,12 @@ export const projects: Project[] = [
   {
     id: 'bookmark',
     title: 'Bookmark',
-    category: 'Reading tool',
-    description: 'A personal bookmarking tool for PDF books.',
+    category: 'PDF reader',
+    description: 'A JavaScript PDF reader that remembers your last page in the browser. The file itself isn’t saved, so you open the PDF again to pick up where you left off.',
     technologies: ['JavaScript'],
     links: [
       {
-        label: 'View source',
+        label: 'Source code',
         href: 'https://github.com/rohb22/bookmark',
       },
     ],

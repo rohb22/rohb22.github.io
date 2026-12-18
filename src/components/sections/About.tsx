@@ -3,7 +3,7 @@ import { Section } from '../layout/Section';
 
 export function About() {
   return (
-    <Section id="about" label="About" title="A little about me">
+    <Section id="about" label="About" title="About me">
       <div className="prose">
         {profile.about.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>

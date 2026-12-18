@@ -12,8 +12,8 @@ export function Hero() {
           <p className="hero__lead">{profile.focus}</p>
           <p className="hero__summary">{profile.summary}</p>
           <div className="button-group">
-            <ButtonLink href="#projects">View selected work <span aria-hidden="true">↓</span></ButtonLink>
-            <a className="text-link hero__contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            <ButtonLink href="#projects">View projects <span aria-hidden="true">↓</span></ButtonLink>
+            <a className="text-link hero__contact" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>

@@ -24,7 +24,7 @@ export function Header() {
           </ul>
         </nav>
         <a className="header-contact" href="#contact">
-          Say hello <span aria-hidden="true">↗</span>
+          Contact <span aria-hidden="true">↗</span>
         </a>
       </div>
     </header>

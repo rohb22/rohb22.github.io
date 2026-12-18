@@ -6,7 +6,7 @@ export function Projects() {
   return (
     <Section
       id="projects"
-      title="Selected work"
+      title="Selected projects"
       label="Projects"
     >
       <div className="card-grid">

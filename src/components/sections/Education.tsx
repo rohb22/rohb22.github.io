@@ -3,7 +3,7 @@ import { Section } from '../layout/Section';
 
 export function Education() {
   return (
-    <Section id="education" label="Education" title="Learning by building">
+    <Section id="education" label="Education" title="My studies">
       <article className="education-entry">
         <div>
           <p className="eyebrow">In progress</p>

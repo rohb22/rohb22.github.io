@@ -7,8 +7,8 @@ export function Contact() {
     <Section
       id="contact"
       label="Contact"
-      title="Let’s talk."
-      intro="I’m interested in software engineering opportunities and in meeting people who like building useful things."
+      title="Email and social links"
+      intro="If you have a question about one of my projects, feel free to email me."
     >
       <div className="contact-panel">
         <div>
