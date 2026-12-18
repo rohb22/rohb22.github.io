@@ -4,6 +4,7 @@ export const projects: Project[] = [
   {
     id: 'project-manager',
     title: 'Project Manager',
+    category: 'Mobile app',
     description:
       'A mobile app to quickly capture and organize project ideas, so no good concept gets forgotten.',
     technologies: ['React Native', 'Expo'],
@@ -17,6 +18,7 @@ export const projects: Project[] = [
   {
     id: 'thermal-expansion-simulator',
     title: 'Thermal Expansion Simulator',
+    category: 'Interactive simulation',
     description:
       'A physics-based simulation built with Godot that visually demonstrates thermal expansion as an interactive, accessible educational tool.',
     technologies: ['Godot'],
@@ -30,6 +32,7 @@ export const projects: Project[] = [
   {
     id: 'ayanon-timer',
     title: 'Ayanon Timer',
+    category: 'Web app',
     description:
       'A minimalist productivity tool that helps students manage study sessions with a clean countdown interface, session tracking, and optional break reminders.',
     technologies: ['React'],
@@ -43,6 +46,7 @@ export const projects: Project[] = [
   {
     id: 'bookmark',
     title: 'Bookmark',
+    category: 'Reading tool',
     description: 'A personal bookmarking tool for PDF books.',
     technologies: ['JavaScript'],
     links: [

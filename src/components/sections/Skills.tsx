@@ -6,8 +6,8 @@ export function Skills() {
   return (
     <Section
       id="skills"
-      title="Skills"
-      intro="Languages, frameworks, and tools I use to build software."
+      label="03 / Skills"
+      title="My toolkit"
     >
       <div className="card-grid">
         {skillGroups.map((group) => (

@@ -10,7 +10,8 @@ export function Header() {
           href="#hero"
           aria-label={`${profile.name}, back to top`}
         >
-          {profile.name}
+          <span className="brand-mark" aria-hidden="true">rp<span>.</span></span>
+          <span>{profile.name}</span>
         </a>
         <nav aria-label="Primary">
           <ul className="site-nav">
@@ -23,6 +24,9 @@ export function Header() {
             ))}
           </ul>
         </nav>
+        <a className="header-contact" href="#contact">
+          Say hello <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </header>
   );

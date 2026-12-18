@@ -9,6 +9,7 @@ export function Footer() {
         <p>
           &copy; {currentYear} {profile.name}
         </p>
+        <a className="text-link" href="#hero">Back to top <span aria-hidden="true">↑</span></a>
       </div>
     </footer>
   );

@@ -6,8 +6,8 @@ export function Projects() {
   return (
     <Section
       id="projects"
-      title="Projects"
-      intro="A selection of things I have built across mobile apps, web tools, and interactive simulations."
+      title="Selected work"
+      label="01 / Projects"
     >
       <div className="card-grid">
         {projects.map((project) => (

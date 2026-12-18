@@ -13,4 +13,10 @@ export const skillGroups: SkillGroup[] = [
     summary: 'Web, backend, and database technologies I have worked with.',
     skills: ['React', 'Node.js', 'ExpressJS', 'Flask', 'CodeIgniter 4', 'MySQL'],
   },
+  {
+    id: 'learning',
+    title: 'Currently learning',
+    summary: 'Areas I’m exploring through small experiments.',
+    skills: ['Machine learning', 'Model evaluation', 'AI engineering'],
+  },
 ];

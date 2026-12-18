@@ -1,5 +1,6 @@
+import { useState } from 'react';
 import type { Project } from '../../types';
-import { ButtonLink } from './ButtonLink';
+import { ProjectArtwork } from './PortfolioArt';
 import { Tag } from './Tag';
 
 interface ProjectCardProps {
@@ -7,9 +8,19 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project }: ProjectCardProps) {
+  const [failedImage, setFailedImage] = useState<string>();
+  const image = project.image;
   return (
     <article className="card project-card">
+      <div className="project-card__visual">
+        {image && failedImage !== image.src ? (
+          <img src={image.src} alt={image.alt} loading="lazy" onError={() => setFailedImage(image.src)} />
+        ) : (
+          <ProjectArtwork projectId={project.id} />
+        )}
+      </div>
       <div className="project-card__content">
+        <p className="eyebrow">{project.category}</p>
         <h3 className="card__title">{project.title}</h3>
         <p className="card__text">{project.description}</p>
       </div>
@@ -24,9 +35,9 @@ export function ProjectCard({ project }: ProjectCardProps) {
         {project.links.length > 0 && (
           <div className="project-card__links">
             {project.links.map((link) => (
-              <ButtonLink key={link.href} href={link.href} variant="secondary" external>
-                {link.label}
-              </ButtonLink>
+              <a className="text-link" key={link.href} href={link.href} target="_blank" rel="noreferrer" aria-label={`${link.label}: ${project.title} (opens in a new tab)`}>
+                {link.label} <span aria-hidden="true">↗</span>
+              </a>
             ))}
           </div>
         )}
