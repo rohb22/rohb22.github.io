@@ -1,39 +1,15 @@
-const terrainPoint = (u: number, v: number) => {
-  const peak = (x: number, y: number, width: number, height: number) =>
-    height * Math.exp(-((u - x) ** 2 + (v - y) ** 2) / width);
-  const z = peak(0.54, 0.47, 0.06, 142) + peak(0.21, 0.72, 0.045, 56) + peak(0.82, 0.68, 0.025, 41);
-  return `${(234 + 197 * u - 182 * v).toFixed(2)},${(111 + 84 * u + 84 * v - z).toFixed(2)}`;
-};
-
-const terrainLines = Array.from({ length: 24 }, (_, i) => {
-  const progress = i / 23;
-  const curve = (alongU: boolean) => Array.from({ length: 61 }, (_, j) => {
-    const t = j / 60;
-    return alongU ? terrainPoint(t, progress) : terrainPoint(progress, t);
-  }).join(' ');
-  return [curve(true), curve(false)];
-});
-
-export function TerrainStudy() {
+export function FeaturedProjectArtwork() {
   return (
-    <svg className="terrain" viewBox="0 0 480 350" fill="none" aria-hidden="true">
-      <defs>
-        <pattern id="terrain-grid" width="16" height="16" patternUnits="userSpaceOnUse">
-          <path d="M0 16V0h16" stroke="#43506a" strokeWidth=".7" opacity=".55" />
-        </pattern>
-      </defs>
+    <svg className="hero__artwork" viewBox="0 0 480 350" fill="none" role="img" aria-label="Concept mockup of Project Manager, a mobile app for capturing and organizing project ideas" fontFamily="system-ui, sans-serif">
       <rect width="480" height="350" fill="#202a3d" />
-      <rect x="16" y="16" width="448" height="318" fill="url(#terrain-grid)" />
-      <path d="M24 34V24h10m412 0h10v10M24 316v10h10m412 0h10v-10" stroke="#8c9bb6" />
-      <path d="M240 42v270M45 172h390" stroke="#8493b0" strokeDasharray="3 6" opacity=".7" />
-      <path d="M52 196 234 111l197 84-181 89z" fill="#343c59" fillOpacity=".85" stroke="#7b82ae" />
-      <g stroke="#c0b6e9" strokeWidth=".95" strokeLinejoin="round">
-        {terrainLines.map(([u, v]) => (
-          <g key={u}><polyline points={u} /><polyline points={v} opacity=".75" /></g>
-        ))}
-      </g>
-      <path d="M53 48v12m-6-6h12m367 238v12m-6-6h12M240 47v14m-7-7h14" stroke="#aeb8ce" />
-      <circle cx="240" cy="54" r="2" fill="#d9d0f5" />
+      <path d="M24 34V24h10m412 0h10v10M24 316v10h10m412 0h10v-10" stroke="#8998b4" />
+      <rect x="43" y="62" width="175" height="235" rx="20" fill="#303b54" stroke="#50607c" />
+      <g transform="translate(-147 5) scale(1.07)">{artwork['project-manager'].scene}</g>
+      <path d="M267 112h24" stroke="#b9abe5" />
+      <text x="267" y="103" fill="#c2b6e9" fontSize="14" fontFamily="monospace">MOBILE APP</text>
+      <text x="267" y="151" fill="#f6f7fc" fontSize="30" fontWeight="600" letterSpacing="-1">Project</text>
+      <text x="267" y="186" fill="#f6f7fc" fontSize="30" fontWeight="600" letterSpacing="-1">Manager</text>
+      <text x="267" y="221" fill="#c0cbe0" fontSize="15">React Native / Expo</text>
     </svg>
   );
 }

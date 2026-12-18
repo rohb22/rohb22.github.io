@@ -1,13 +1,13 @@
 import { profile } from '../../data/profile';
 import { ButtonLink } from '../ui/ButtonLink';
-import { TerrainStudy } from '../ui/PortfolioArt';
+import { FeaturedProjectArtwork } from '../ui/PortfolioArt';
 
 export function Hero() {
   return (
     <section id="hero" className="hero" aria-labelledby="hero-title">
       <div className="container hero__inner">
         <div>
-          <p className="eyebrow hero__eyebrow">{profile.role}</p>
+          <p className="eyebrow hero__eyebrow">Computer Engineering Student</p>
           <h1 id="hero-title" className="hero__title">
             {profile.name}<span aria-hidden="true">.</span>
           </h1>
@@ -19,9 +19,9 @@ export function Hero() {
           </div>
         </div>
         <figure className="hero__figure">
-          <TerrainStudy />
+          <FeaturedProjectArtwork />
           <figcaption className="figure-caption">
-            <span>Fig. 01 <span aria-hidden="true">/</span> A study in systems</span>
+            <span>Fig. 01 <span aria-hidden="true">/</span> Project Manager concept</span>
             <span>{profile.location}</span>
           </figcaption>
         </figure>

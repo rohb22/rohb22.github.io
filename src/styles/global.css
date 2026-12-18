@@ -422,7 +422,7 @@ main:focus {
   margin: 0;
 }
 
-.terrain {
+.hero__artwork {
   display: block;
   width: 100%;
   height: auto;
